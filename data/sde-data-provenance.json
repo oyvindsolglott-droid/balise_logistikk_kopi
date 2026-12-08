@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "44aa116c-85be-4f9a-b172-742873914c04",
+  "generationId": "6525c7d8-392a-4e04-bab9-d4157d575760",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-08T04:29:24+01:00",
-  "completedAt": "2026-12-08T04:40:59+01:00",
+  "startedAt": "2026-12-08T15:56:59+01:00",
+  "completedAt": "2026-12-08T16:07:02+01:00",
   "intendedCycle": {
-    "id": "2026-12-08T04:00@Europe/Oslo",
+    "id": "2026-12-08T15:00@Europe/Oslo",
     "date": "2026-12-08",
-    "hour": "04",
+    "hour": "15",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-08T04:00:00+01:00",
+    "effectiveBoundary": "2026-12-08T15:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
     "event": "schedule",
-    "runId": "47979067677",
+    "runId": "48087421272",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-08T04:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-08T04:28:43+01:00",
-    "actualGeneratorStart": "2026-12-08T04:29:24+01:00",
+    "scheduledFor": "2026-12-08T15:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-08T15:56:38+01:00",
+    "actualGeneratorStart": "2026-12-08T15:56:59+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -38,16 +38,16 @@
   "datasets": {
     "idag": {
       "path": "data/api_idag.json",
-      "operationalDate": "2026-12-07",
-      "sha256": "67d9cc41f0f8aa31a775044601a581a10711ea0cb04a2c14b6d637e672366271",
+      "operationalDate": "2026-12-08",
+      "sha256": "50c2d1d0b6077d8faa0a8b0b841bccaba8e06362ad1420b68ec469869a5a4a1c",
       "bytes": 2683,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
-      "operationalDate": "2026-12-08",
-      "sha256": "e6aea09b74b66088c620905a47579370257a225914f719229058e5383cc68efe",
-      "bytes": 2975,
+      "operationalDate": "2026-12-09",
+      "sha256": "5167aa1fbd71acabe319f610d53ec917fe191d833bd403e11e0e70fe3e25801f",
+      "bytes": 3896,
       "recordCount": 0
     }
   },
