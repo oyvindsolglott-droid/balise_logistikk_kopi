@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "6525c7d8-392a-4e04-bab9-d4157d575760",
+  "generationId": "3eb1cf82-b388-4843-8e1c-48ecc2f9971c",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-08T15:56:59+01:00",
-  "completedAt": "2026-12-08T16:07:02+01:00",
+  "startedAt": "2026-12-09T13:54:57+01:00",
+  "completedAt": "2026-12-09T14:04:56+01:00",
   "intendedCycle": {
-    "id": "2026-12-08T15:00@Europe/Oslo",
-    "date": "2026-12-08",
-    "hour": "15",
+    "id": "2026-12-09T07:00@Europe/Oslo",
+    "date": "2026-12-09",
+    "hour": "07",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-08T15:00:00+01:00",
+    "effectiveBoundary": "2026-12-09T07:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
-    "event": "schedule",
-    "runId": "48087421272",
+    "event": "workflow_dispatch",
+    "runId": "48306516359",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-08T15:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-08T15:56:38+01:00",
-    "actualGeneratorStart": "2026-12-08T15:56:59+01:00",
+    "scheduledFor": "2026-12-09T07:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-09T13:54:36+01:00",
+    "actualGeneratorStart": "2026-12-09T13:54:57+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -38,16 +38,16 @@
   "datasets": {
     "idag": {
       "path": "data/api_idag.json",
-      "operationalDate": "2026-12-08",
-      "sha256": "50c2d1d0b6077d8faa0a8b0b841bccaba8e06362ad1420b68ec469869a5a4a1c",
-      "bytes": 2683,
+      "operationalDate": "2026-12-09",
+      "sha256": "399f7c679dc15d24945ef413402a979834e59449d05f3813a0a6aba0020072f6",
+      "bytes": 2697,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
       "operationalDate": "2026-12-09",
-      "sha256": "5167aa1fbd71acabe319f610d53ec917fe191d833bd403e11e0e70fe3e25801f",
-      "bytes": 3896,
+      "sha256": "bd6dce1766dff0221f27c5fbfa2d2454323cf8c341fb8c72557c8044391b26a1",
+      "bytes": 2700,
       "recordCount": 0
     }
   },
