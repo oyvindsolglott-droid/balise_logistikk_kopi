@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "272b00d8-28e3-446f-ba9a-1bf767d69e00",
+  "generationId": "537f2f55-33b8-4083-b03b-d3e4592e135d",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-14T21:04:17+01:00",
-  "completedAt": "2026-12-14T21:15:58+01:00",
+  "startedAt": "2026-12-15T15:57:41+01:00",
+  "completedAt": "2026-12-15T16:07:47+01:00",
   "intendedCycle": {
-    "id": "2026-12-14T21:00@Europe/Oslo",
-    "date": "2026-12-14",
-    "hour": "21",
+    "id": "2026-12-15T15:00@Europe/Oslo",
+    "date": "2026-12-15",
+    "hour": "15",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-14T21:00:00+01:00",
+    "effectiveBoundary": "2026-12-15T15:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
     "event": "schedule",
-    "runId": "49380051660",
+    "runId": "49569355867",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-14T21:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-14T21:03:35+01:00",
-    "actualGeneratorStart": "2026-12-14T21:04:17+01:00",
+    "scheduledFor": "2026-12-15T15:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-15T15:57:16+01:00",
+    "actualGeneratorStart": "2026-12-15T15:57:41+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -38,16 +38,16 @@
   "datasets": {
     "idag": {
       "path": "data/api_idag.json",
-      "operationalDate": "2026-12-14",
-      "sha256": "4fdb804bdc15c896e5152dedc0ccce0b9be18a30d1a2f5a6234aa108d87cb57d",
-      "bytes": 2757,
+      "operationalDate": "2026-12-15",
+      "sha256": "641523b19073bd7d8055bb3a085803a55215624fb1c2d58bca1bac7fe79b7316",
+      "bytes": 2764,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
-      "operationalDate": "2026-12-15",
-      "sha256": "120a53fb5c3980460640ec159a2cbe100ae8c0a1af2e8708299173029459bf29",
-      "bytes": 3554,
+      "operationalDate": "2026-12-16",
+      "sha256": "7227c9c3c5fa5fbb263921fbccfc281c527d98478109c37e63b4453b3f495b78",
+      "bytes": 3981,
       "recordCount": 0
     }
   },
