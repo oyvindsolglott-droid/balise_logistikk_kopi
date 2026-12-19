@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "b4d47d81-aecf-4d7c-8e22-a35cb0d347e1",
+  "generationId": "961077d2-dff3-48f6-a9a8-bcfac1a3cd72",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-19T07:15:01+01:00",
-  "completedAt": "2026-12-19T07:24:09+01:00",
+  "startedAt": "2026-12-19T16:54:19+01:00",
+  "completedAt": "2026-12-19T17:03:23+01:00",
   "intendedCycle": {
-    "id": "2026-12-19T07:00@Europe/Oslo",
+    "id": "2026-12-19T15:00@Europe/Oslo",
     "date": "2026-12-19",
-    "hour": "07",
+    "hour": "15",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-19T07:00:00+01:00",
+    "effectiveBoundary": "2026-12-19T15:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
-    "event": "schedule",
-    "runId": "50453111414",
+    "event": "workflow_dispatch",
+    "runId": "50507573351",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-19T07:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-19T07:14:19+01:00",
-    "actualGeneratorStart": "2026-12-19T07:15:01+01:00",
+    "scheduledFor": "2026-12-19T15:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-19T16:54:01+01:00",
+    "actualGeneratorStart": "2026-12-19T16:54:19+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -39,15 +39,15 @@
     "idag": {
       "path": "data/api_idag.json",
       "operationalDate": "2026-12-19",
-      "sha256": "4aee4de9b69cec9a7bc83bc42e12ce23425874d69afb0bf03bfbaf181ede664a",
+      "sha256": "ae551f612bb08d8f4e29dfb4a793e287a68362ee2e3f25bde5e09e3688a0a1bc",
       "bytes": 3583,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
-      "operationalDate": "2026-12-19",
-      "sha256": "d6c2e2485d6231723b502616eb00309d535a6e08ca953d9c44bc0d406924a569",
-      "bytes": 3586,
+      "operationalDate": "2026-12-20",
+      "sha256": "184c785da11a7744deb9772db05214592f62a7c80d2d8bf92705e43002c8d5b7",
+      "bytes": 4178,
       "recordCount": 0
     }
   },
