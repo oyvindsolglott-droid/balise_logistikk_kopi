@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "04f60c0a-35fa-4e06-980a-6376cc2fd41b",
+  "generationId": "983e2ca7-5a61-4f85-a888-f351e88fa6e1",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-21T16:20:53+01:00",
-  "completedAt": "2026-12-21T16:31:07+01:00",
+  "startedAt": "2026-12-22T04:54:39+01:00",
+  "completedAt": "2026-12-22T05:05:52+01:00",
   "intendedCycle": {
-    "id": "2026-12-21T15:00@Europe/Oslo",
-    "date": "2026-12-21",
-    "hour": "15",
+    "id": "2026-12-22T04:00@Europe/Oslo",
+    "date": "2026-12-22",
+    "hour": "04",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-21T15:00:00+01:00",
+    "effectiveBoundary": "2026-12-22T04:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
-    "event": "workflow_dispatch",
-    "runId": "50831021989",
+    "event": "schedule",
+    "runId": "50967186122",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-21T15:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-21T16:20:29+01:00",
-    "actualGeneratorStart": "2026-12-21T16:20:53+01:00",
+    "scheduledFor": "2026-12-22T04:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-22T04:54:21+01:00",
+    "actualGeneratorStart": "2026-12-22T04:54:39+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -39,15 +39,15 @@
     "idag": {
       "path": "data/api_idag.json",
       "operationalDate": "2026-12-21",
-      "sha256": "2cb752c94290656a079bf5f38446788d371091c97eabce4e043b3b6e319e3465",
-      "bytes": 2900,
+      "sha256": "8ef58d44fe01833afbe89c98f22ec15e7c1906c374a5babd2619f7149a026b1c",
+      "bytes": 2886,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
       "operationalDate": "2026-12-22",
-      "sha256": "22b3a1c3647274f33b00de1106afee61da5ed2e31e0845224285cf4199f4c747",
-      "bytes": 3805,
+      "sha256": "357316de851beeffa79f44441e661b58df9b61c0ba9ccf380c3b212a38f1b593",
+      "bytes": 2816,
       "recordCount": 0
     }
   },
