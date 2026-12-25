@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "3d9ecccc-17ab-4edc-8779-2a320e5a5cf9",
+  "generationId": "af48a464-b847-4c26-9bf0-de5dd7b09ea1",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-25T17:33:04+01:00",
-  "completedAt": "2026-12-25T17:42:17+01:00",
+  "startedAt": "2026-12-25T21:04:41+01:00",
+  "completedAt": "2026-12-25T21:14:17+01:00",
   "intendedCycle": {
-    "id": "2026-12-25T15:00@Europe/Oslo",
+    "id": "2026-12-25T21:00@Europe/Oslo",
     "date": "2026-12-25",
-    "hour": "15",
+    "hour": "21",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-25T15:00:00+01:00",
+    "effectiveBoundary": "2026-12-25T21:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
     "event": "schedule",
-    "runId": "51815089628",
+    "runId": "51840692814",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-25T15:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-25T17:32:36+01:00",
-    "actualGeneratorStart": "2026-12-25T17:33:04+01:00",
+    "scheduledFor": "2026-12-25T21:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-25T21:04:19+01:00",
+    "actualGeneratorStart": "2026-12-25T21:04:41+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -39,15 +39,15 @@
     "idag": {
       "path": "data/api_idag.json",
       "operationalDate": "2026-12-25",
-      "sha256": "1e301dcce3e1aabedaa9e6c31baa625d7f6398f68f23280bb6e2d6f64e38faf4",
+      "sha256": "d67b69063ad50248ce13b38a0512f883829cb1eb5a6734741868387f09466d4d",
       "bytes": 3812,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
       "operationalDate": "2026-12-26",
-      "sha256": "56623be100760f2210177db2c87e849d55695368f3315a9ddceaf00e513beed0",
-      "bytes": 4138,
+      "sha256": "92ca0ed19980824feae84144e89cd32566b8d558e981040de0bc5515458c6047",
+      "bytes": 3991,
       "recordCount": 0
     }
   },
