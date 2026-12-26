@@ -1,24 +1,24 @@
 {
   "schema": "sde-data-provenance/v1",
-  "generationId": "af48a464-b847-4c26-9bf0-de5dd7b09ea1",
+  "generationId": "246d9b54-6d8b-4e4c-bc68-29a705a4aa5b",
   "timeZone": "Europe/Oslo",
-  "startedAt": "2026-12-25T21:04:41+01:00",
-  "completedAt": "2026-12-25T21:14:17+01:00",
+  "startedAt": "2026-12-26T10:45:41+01:00",
+  "completedAt": "2026-12-26T10:54:33+01:00",
   "intendedCycle": {
-    "id": "2026-12-25T21:00@Europe/Oslo",
-    "date": "2026-12-25",
-    "hour": "21",
+    "id": "2026-12-26T07:00@Europe/Oslo",
+    "date": "2026-12-26",
+    "hour": "07",
     "firstAttemptMinute": 7,
-    "effectiveBoundary": "2026-12-25T21:00:00+01:00",
+    "effectiveBoundary": "2026-12-26T07:00:00+01:00",
     "derivation": "latest_operational_cycle_or_explicit_manual"
   },
   "workflow": {
     "event": "schedule",
-    "runId": "51840692814",
+    "runId": "51930064588",
     "runAttempt": "1",
-    "scheduledFor": "2026-12-25T21:00@Europe/Oslo",
-    "actualWorkflowStart": "2026-12-25T21:04:19+01:00",
-    "actualGeneratorStart": "2026-12-25T21:04:41+01:00",
+    "scheduledFor": "2026-12-26T07:00@Europe/Oslo",
+    "actualWorkflowStart": "2026-12-26T10:45:26+01:00",
+    "actualGeneratorStart": "2026-12-26T10:45:41+01:00",
     "generatorExecuted": true
   },
   "source": {
@@ -38,16 +38,16 @@
   "datasets": {
     "idag": {
       "path": "data/api_idag.json",
-      "operationalDate": "2026-12-25",
-      "sha256": "d67b69063ad50248ce13b38a0512f883829cb1eb5a6734741868387f09466d4d",
-      "bytes": 3812,
+      "operationalDate": "2026-12-26",
+      "sha256": "e1156dee5f1652163a186b1c5a052a601c150ec496beff737f1565575ded9136",
+      "bytes": 3722,
       "recordCount": 0
     },
     "imorgen": {
       "path": "data/api_imorgen.json",
       "operationalDate": "2026-12-26",
-      "sha256": "92ca0ed19980824feae84144e89cd32566b8d558e981040de0bc5515458c6047",
-      "bytes": 3991,
+      "sha256": "9a786f2303c5cd1c227897e42355205f100ae00e5e7b0ae3c0cbef9b70a8d6f3",
+      "bytes": 3725,
       "recordCount": 0
     }
   },
